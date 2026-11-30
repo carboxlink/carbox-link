@@ -30,6 +30,7 @@
 - **🧭 1-Tap Car Navigation**: Send addresses or Google Maps share links directly to **Google Maps**, **Waze**, **VIETMAP LIVE**, or **Navitel** with hands-free auto-start.
 - **🖱️ Large Virtual Touchpad + Double-Tap Drag**: Smooth wireless mouse cursor + double-tap & hold to pan maps or scroll pages, plus draggable Floating Home Ball.
 - **▣ 1-Tap Split Screen**: Launch any 2 apps side-by-side (`30/70`, `50/50`, `70/30`), swap left/right, and save favorite combos.
+- **⚡ Boot Workflow Builder**: Automate multi-step sequences on car ignition (`Wait` → `Open Maps / Split Combo` → `Play Music` → `Home` / `Hotspot`) with 1-tap **Test Now**.
 - **🎵 Offline Music Player & Wi-Fi Upload**: Built-in MP3/FLAC/M4A player with **steering-wheel media controls**, folder repeat/shuffle, and drag-and-drop Wi-Fi music upload from PC/phone.
 - **🎬 Instant YouTube Playback**: Search and play directly on SmartTube, NewPipe, or YouTube.
 - **🌐 Bilingual (`EN / VI`)**: Automatically matches your phone and Box language.
@@ -41,7 +42,9 @@
 
 1. Download **`CarBox-Link-vX.Y.Z.apk`** from the [**Releases**](../../releases) page.
 2. Install the APK on your Android AI Box.
-   - **Note on Google Play Protect**: Because this APK is installed outside Google Play and uses Android Accessibility for the virtual mouse, Play Protect may show a warning. Tap **`More details ∨` → `Install anyway`** (or **`Scan app` → `Install anyway`**).
+   - **⚠️ Note on Google Play Protect ("Unsafe app blocked")**: Because this APK is sideloaded outside Google Play and uses Android Accessibility for the virtual mouse, Play Protect may warn or block it:
+     - Tap **`More details ∨` → `Install anyway`** (or **`Scan app` → `Install anyway`**).
+     - *If your Box hides "Install anyway"*: open **Google Play Store → Profile icon (top-right) → Play Protect → ⚙️ Settings → temporarily turn OFF "Scan apps with Play Protect"**, install the APK, then turn Play Protect back ON *(or install via `adb install -r CarBox-Link-vX.Y.Z.apk`)*.
 3. Open **CarBox Link** once on the Box and complete the **3-step Quick Setup**:
    - **Step 1**: Enable **Accessibility** *(if grayed out on Android 13–15, tap **`🔓 Grayed out?`** → tap **`⋮`** top-right → **Allow restricted settings** → return to Step 1)*.
    - **Step 2**: Tap **Allow Background Run** & disable **Pause app activity if unused** (keeps the background service running reliably).
@@ -58,7 +61,9 @@
 ## 🇻🇳 Hướng dẫn cài đặt nhanh (Tiếng Việt)
 
 1. Tải file **`CarBox-Link-vX.Y.Z.apk`** ở mục [**Releases**](../../releases) và cài đặt lên Android Box.
-   - *Lưu ý Google Play Protect*: Vì là file APK cài ngoài CH Play có quyền Trợ năng điều khiển chuột ảo, nếu Google Play Protect hiện cảnh báo, bạn bấm **`Chi tiết khác ∨` → `Vẫn cài đặt`** (`More details` → `Install anyway`).
+   - **⚠️ Lưu ý cảnh báo Google Play Protect (*"Ứng dụng không an toàn bị chặn"*)**: Vì là file APK cài ngoài CH Play có quyền Trợ năng điều khiển chuột ảo, Google Play Protect có thể hiện cảnh báo:
+     - Bấm **`Chi tiết khác ∨` → `Vẫn cài đặt`** (`More details` → `Install anyway`).
+     - *Nếu Box bị ẩn nút "Vẫn cài đặt"*: mở **CH Play → Avatar góc trên phải → Play Protect → ⚙️ Cài đặt → tắt tạm "Quét ứng dụng bằng Play Protect"**, cài xong file APK rồi bật lại bình thường *(hoặc cài qua máy tính bằng `adb install -r CarBox-Link-vX.Y.Z.apk`)*.
 2. Mở ứng dụng **CarBox Link** trên màn hình xe 1 lần duy nhất và bấm theo **3 bước trên màn hình**:
    - **Bước 1**: Bật **Trợ năng** *(nếu nút bị mờ trên Android 13–15, bấm **`🔓 Bị mờ?`** → dấu **`⋮`** góc trên phải → **Cho phép cài đặt bị hạn chế** → quay lại bật Bước 1)*.
    - **Bước 2**: Cho phép chạy nền & tắt *Tự thu hồi quyền*.
