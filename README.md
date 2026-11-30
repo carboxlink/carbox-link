@@ -5,6 +5,7 @@
 > Perfect for non-touchscreen cars (Mazda CX-30, Mazda 3, CX-5, BMW, Audi, Lexus...) — no App Store install needed! Just open `http://carbox.local:8080` in Safari or Chrome.
 >
 > 🎬 **Watch Live Demo on Mazda CX-30 (YouTube):** https://youtu.be/xJhycn7NZco
+> 💬 **Need setup help or have feature requests?** Join [**r/CarBoxLink**](https://www.reddit.com/r/CarBoxLink) or [**Telegram Community (@CarBoxLinkGroup)**](https://t.me/CarBoxLinkGroup)!
 
 ### 📸 Real In-Car Photos (Mazda CX-30 Non-Touchscreen + iPhone)
 
@@ -113,4 +114,4 @@ adb shell settings put secure accessibility_enabled 1
 - **Get a Pro License Key**:
   - 🌍 **Global ($5 lifetime)**: Support via [**Ko-fi (ko-fi.com/carboxlink)**](https://ko-fi.com/carboxlink) or message [**@CarBoxLinkBot**](https://t.me/CarBoxLinkBot) with your 8-character **Box ID**.
   - 🇻🇳 **Việt Nam (99.000đ trọn đời)**: Copy **Mã Box** trong mục `👑 Pro` rồi nhắn [**💬 Messenger**](https://m.me/61596766269149) hoặc [**✈️ Telegram Bot (@CarBoxLinkBot)**](https://t.me/CarBoxLinkBot) để kích hoạt!
-- **Support / Hỗ trợ**: [**💬 Messenger**](https://m.me/61596766269149) • [**📘 Facebook Fanpage**](https://www.facebook.com/profile.php?id=61596766269149) • [**✈️ Telegram Bot (@CarBoxLinkBot)**](https://t.me/CarBoxLinkBot) • [**GitHub Issues**](../../issues)
+- **Support & Community / Hỗ trợ & Cộng đồng**: [**💬 Telegram Group (@CarBoxLinkGroup)**](https://t.me/CarBoxLinkGroup) • [**🟠 Reddit (r/CarBoxLink)**](https://www.reddit.com/r/CarBoxLink) • [**💬 Messenger**](https://m.me/61596766269149) • [**📘 Facebook Fanpage**](https://www.facebook.com/profile.php?id=61596766269149) • [**GitHub Issues**](../../issues)
