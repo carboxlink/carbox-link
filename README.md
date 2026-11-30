@@ -13,6 +13,12 @@
 | :---: | :---: | :---: |
 | ![Wireless Touchpad on Mazda CX-30](01_cx30_cockpit_touchpad.jpg) | ![1-Tap Split Screen on Mazda CX-30](05_cx30_split_screen.jpg) | ![Offline Music and SmartTube Remote](04_cx30_music_smarttube.jpg) |
 
+### 📱 v1.1.7 Interface Preview (Box Setup • Remote Keyboard • Auto Workflows)
+
+| Android Box Quick Setup (QR + Auto-Start) | Phone Remote (60Hz Touchpad + Keyboard) | Dedicated Auto Tab (Morning / Evening Workflows) |
+| :---: | :---: | :---: |
+| ![CarBox Link Box Setup UI](v117_box_setup_en.png) | ![CarBox Link Phone Remote UI](v117_remote_en.png) | ![CarBox Link Auto Workflows UI](v117_auto_en.png) |
+
 ---
 
 ## 💡 Why CarBox Link?
