@@ -1,10 +1,10 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 13,
-    "versionName": "1.1.10",
-    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.10/CarBox-Link-v1.1.10.apk",
-    "notes": "v1.1.10: Complete English & Vietnamese localization across Web UI, Box notifications, Accessibility labels, and API messages"
+    "versionCode": 14,
+    "versionName": "1.1.11",
+    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.11/CarBox-Link-v1.1.11.apk",
+    "notes": "v1.1.11: New CarBox Link app icon & PWA Home Screen logo"
   },
   "ad": {
     "title": "Support CarBox Link Pro",
