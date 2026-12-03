@@ -52,13 +52,16 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       - name: Announce on Telegram Group
-        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' }}
         env:
           TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID || '@CarBoxLinkGroup' }}
           REL_TITLE: ${{ steps.rel.outputs.title }}
           REL_NOTES: ${{ steps.rel.outputs.notes }}
         run: |
+          if [ -z "$TG_TOKEN" ]; then
+            echo "TELEGRAM_BOT_TOKEN not set; skipping Telegram"
+            exit 0
+          fi
           MSG=$(printf "🚀 %s is LIVE! (100%% Free & 100%% Offline)\n\n%s\n\n⬇️ Download / 1-tap OTA:\nhttps://github.com/carboxlink/carbox-link/releases/latest\n🎬 Live Mazda CX-30 Demo: https://youtu.be/xJhycn7NZco" "$REL_TITLE" "$REL_NOTES")
           curl -fsS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendMessage" \
             -d "chat_id=${TG_CHAT}" \
@@ -67,13 +70,16 @@ jobs:
           echo "Telegram announcement sent to $TG_CHAT"
 
       - name: Announce on Facebook Fanpage
-        if: ${{ secrets.FB_PAGE_ACCESS_TOKEN != '' }}
         env:
           FB_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '61596766269149' }}
           REL_TITLE: ${{ steps.rel.outputs.title }}
           REL_NOTES: ${{ steps.rel.outputs.notes }}
         run: |
+          if [ -z "$FB_TOKEN" ]; then
+            echo "FB_PAGE_ACCESS_TOKEN not set; skipping Facebook"
+            exit 0
+          fi
           MSG=$(printf "⚡ %s is out — 100%% Free & 100%% Offline over your AI Box Wi-Fi!\n\n%s\n\nCosts \$0 with all features unlocked — nothing to lose, just try it on your next drive.\n\n⬇️ Download APK or update in 1 tap inside the app:\nhttps://github.com/carboxlink/carbox-link/releases/latest\n\n🎬 Real Mazda CX-30 Demo: https://youtu.be/xJhycn7NZco" "$REL_TITLE" "$REL_NOTES")
           curl -fsS -X POST "https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed" \
             --data-urlencode "message=${MSG}" \
@@ -82,7 +88,6 @@ jobs:
           echo "Facebook Fanpage post published"
 
       - name: Announce on Reddit r/CarBoxLink
-        if: ${{ secrets.REDDIT_CLIENT_ID != '' && secrets.REDDIT_CLIENT_SECRET != '' && secrets.REDDIT_USERNAME != '' && secrets.REDDIT_PASSWORD != '' }}
         env:
           R_CID: ${{ secrets.REDDIT_CLIENT_ID }}
           R_SEC: ${{ secrets.REDDIT_CLIENT_SECRET }}
@@ -92,6 +97,10 @@ jobs:
           REL_TITLE: ${{ steps.rel.outputs.title }}
           REL_NOTES: ${{ steps.rel.outputs.notes }}
         run: |
+          if [ -z "$R_CID" ] || [ -z "$R_SEC" ] || [ -z "$R_USER" ] || [ -z "$R_PASS" ]; then
+            echo "Reddit secrets not set; skipping Reddit"
+            exit 0
+          fi
           TOKEN=$(curl -fsS -A "CarBoxLinkReleaseBot/1.0" -u "${R_CID}:${R_SEC}" \
             -d "grant_type=password" \
             --data-urlencode "username=${R_USER}" \
