@@ -1,10 +1,10 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 14,
-    "versionName": "1.1.11",
-    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.11/CarBox-Link-v1.1.11.apk",
-    "notes": "v1.1.11: New CarBox Link app icon & PWA Home Screen logo"
+    "versionCode": 15,
+    "versionName": "1.1.12",
+    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.12/CarBox-Link-v1.1.12.apk",
+    "notes": "v1.1.12: Unified Deep Navy & Sky Blue brand theme across Phone Web UI, Box Setup screen, Floating Home button, and Virtual Cursor"
   },
   "ad": {
     "title": "Support CarBox Link Pro",
