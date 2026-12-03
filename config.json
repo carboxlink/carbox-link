@@ -1,10 +1,10 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 10,
-    "versionName": "1.1.7",
-    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.7/CarBox-Link-v1.1.7.apk",
-    "notes": "v1.1.7: Dedicated Auto tab (Morning/Evening workflows, Music App auto-play, Nav address/coordinates, Play & Pause), Remote Keyboard with Hide Car Keyboard toggle, header version badge, 60Hz touchpad & performance optimizations"
+    "versionCode": 12,
+    "versionName": "1.1.9",
+    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.9/CarBox-Link-v1.1.9.apk",
+    "notes": "v1.1.9: Lower touchpad & connection latency (HTTP Keep-Alive, ThreadPool, Gzip/ETag), reduced Box CPU/RAM usage via delta status sync and optimized mDNS, and automatic offline music queue refresh"
   },
   "ad": {
     "title": "Support CarBox Link Pro",
