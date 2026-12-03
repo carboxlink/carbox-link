@@ -1,10 +1,10 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 15,
-    "versionName": "1.1.12",
-    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.12/CarBox-Link-v1.1.12.apk",
-    "notes": "v1.1.12: Unified Deep Navy & Sky Blue brand theme across Phone Web UI, Box Setup screen, Floating Home button, and Virtual Cursor"
+    "versionCode": 16,
+    "versionName": "1.1.13",
+    "apkUrl": "https://github.com/carboxlink/carbox-link/releases/download/v1.1.13/CarBox-Link-v1.1.13.apk",
+    "notes": "v1.1.13: Added Android 15 (targetSdk 35) compatibility, Accessibility disclosure dialog, and CarBox Link Pro Unlocker support"
   },
   "ad": {
     "title": "Support CarBox Link Pro",
