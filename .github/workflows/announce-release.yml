@@ -1,0 +1,113 @@
+name: Announce CarBox Link Release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to announce (e.g. v1.1.10)'
+        required: false
+        default: 'v1.1.10'
+      notes:
+        description: 'Optional custom release notes override'
+        required: false
+        default: ''
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve release metadata
+        id: rel
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ github.event.inputs.tag }}
+          INPUT_NOTES: ${{ github.event.inputs.notes }}
+        run: |
+          if [ "${{ github.event_name }}" = "release" ]; then
+            TAG="${{ github.event.release.tag_name }}"
+            TITLE="${{ github.event.release.name }}"
+            URL="${{ github.event.release.html_url }}"
+            NOTES=$(jq -r '.release.body // ""' "$GITHUB_EVENT_PATH")
+          else
+            TAG="${INPUT_TAG:-v1.1.10}"
+            JSON=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/${{ github.repository }}/releases/tags/$TAG")
+            TITLE=$(echo "$JSON" | jq -r '.name // ""')
+            URL=$(echo "$JSON" | jq -r '.html_url // ""')
+            NOTES=$(echo "$JSON" | jq -r '.body // ""')
+            if [ -n "$INPUT_NOTES" ]; then
+              NOTES="$INPUT_NOTES"
+            fi
+          fi
+          [ -z "$TITLE" ] && TITLE="CarBox Link $TAG"
+          [ -z "$URL" ] && URL="https://github.com/${{ github.repository }}/releases/latest"
+          {
+            echo "tag=$TAG"
+            echo "title=$TITLE"
+            echo "url=$URL"
+            echo "notes<<EOF_NOTES"
+            echo "$NOTES"
+            echo "EOF_NOTES"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Announce on Telegram Group
+        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' }}
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID || '@CarBoxLinkGroup' }}
+          REL_TITLE: ${{ steps.rel.outputs.title }}
+          REL_NOTES: ${{ steps.rel.outputs.notes }}
+        run: |
+          MSG=$(printf "🚀 %s is LIVE! (100%% Free & 100%% Offline)\n\n%s\n\n⬇️ Download / 1-tap OTA:\nhttps://github.com/carboxlink/carbox-link/releases/latest\n🎬 Live Mazda CX-30 Demo: https://youtu.be/xJhycn7NZco" "$REL_TITLE" "$REL_NOTES")
+          curl -fsS -X POST "https://api.telegram.org/bot${TG_TOKEN}/sendMessage" \
+            -d "chat_id=${TG_CHAT}" \
+            --data-urlencode "text=${MSG}" \
+            -d "disable_web_page_preview=false" >/dev/null
+          echo "Telegram announcement sent to $TG_CHAT"
+
+      - name: Announce on Facebook Fanpage
+        if: ${{ secrets.FB_PAGE_ACCESS_TOKEN != '' }}
+        env:
+          FB_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '61596766269149' }}
+          REL_TITLE: ${{ steps.rel.outputs.title }}
+          REL_NOTES: ${{ steps.rel.outputs.notes }}
+        run: |
+          MSG=$(printf "⚡ %s is out — 100%% Free & 100%% Offline over your AI Box Wi-Fi!\n\n%s\n\nCosts \$0 with all features unlocked — nothing to lose, just try it on your next drive.\n\n⬇️ Download APK or update in 1 tap inside the app:\nhttps://github.com/carboxlink/carbox-link/releases/latest\n\n🎬 Real Mazda CX-30 Demo: https://youtu.be/xJhycn7NZco" "$REL_TITLE" "$REL_NOTES")
+          curl -fsS -X POST "https://graph.facebook.com/v21.0/${FB_PAGE_ID}/feed" \
+            --data-urlencode "message=${MSG}" \
+            --data-urlencode "link=https://github.com/carboxlink/carbox-link/releases/latest" \
+            -d "access_token=${FB_TOKEN}" >/dev/null
+          echo "Facebook Fanpage post published"
+
+      - name: Announce on Reddit r/CarBoxLink
+        if: ${{ secrets.REDDIT_CLIENT_ID != '' && secrets.REDDIT_CLIENT_SECRET != '' && secrets.REDDIT_USERNAME != '' && secrets.REDDIT_PASSWORD != '' }}
+        env:
+          R_CID: ${{ secrets.REDDIT_CLIENT_ID }}
+          R_SEC: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          R_USER: ${{ secrets.REDDIT_USERNAME }}
+          R_PASS: ${{ secrets.REDDIT_PASSWORD }}
+          REL_TAG: ${{ steps.rel.outputs.tag }}
+          REL_TITLE: ${{ steps.rel.outputs.title }}
+          REL_NOTES: ${{ steps.rel.outputs.notes }}
+        run: |
+          TOKEN=$(curl -fsS -A "CarBoxLinkReleaseBot/1.0" -u "${R_CID}:${R_SEC}" \
+            -d "grant_type=password" \
+            --data-urlencode "username=${R_USER}" \
+            --data-urlencode "password=${R_PASS}" \
+            "https://www.reddit.com/api/v1/access_token" | jq -r '.access_token')
+          if [ -z "$TOKEN" ] || [ "$TOKEN" = "null" ]; then
+            echo "Failed to obtain Reddit OAuth token" >&2
+            exit 1
+          fi
+          BODY=$(printf "Hey everyone, **%s** is now live on GitHub (100%% Free, all features unlocked, 100%% Offline over your AI Box's local Wi-Fi hotspot — zero SIM or internet required).\n\n%s\n\n**Download / 1-Tap OTA Update:**\n- Latest APK: https://github.com/carboxlink/carbox-link/releases/latest\n- Real Mazda CX-30 Demo: https://youtu.be/xJhycn7NZco" "$REL_TITLE" "$REL_NOTES")
+          curl -fsS -A "CarBoxLinkReleaseBot/1.0" \
+            -H "Authorization: bearer ${TOKEN}" \
+            -X POST "https://oauth.reddit.com/api/submit" \
+            -d "api_type=json" \
+            -d "kind=self" \
+            -d "sr=CarBoxLink" \
+            --data-urlencode "title=${REL_TITLE} Released — 100% Free & Offline AI Box Remote" \
+            --data-urlencode "text=${BODY}" >/dev/null
+          echo "Reddit post submitted to r/CarBoxLink"
