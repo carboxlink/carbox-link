@@ -69,6 +69,45 @@ Link tải file APK rời đang tạm ẩn để mọi người dùng bản chí
 
 ---
 
+## ⚡ Smart Startup Automation (Auto Tab)
+
+Set up your car once — every time you start the engine, your Android AI Box automatically gets ready for your drive without touching a single button:
+
+- **🚗 Auto-Start & Auto-Hotspot on Boot:** Automatically starts CarBox Link when the car powers on, with an optional toggle to auto-enable the Box's Wi-Fi Hotspot so your phone reconnects seamlessly.
+- **⏰ Up to 10 Time-Based Schedules (+ Conflict Detection):** Create different routines for **☀️ Default**, **🌅 Morning Commute**, **🌙 Evening Drive**, or any custom hour range (including overnight schedules). Built-in overlap detection alerts you if two active schedules conflict, while the **Default** profile automatically runs as a fallback.
+- **🧩 Visual Step-by-Step Routine Builder (Up to 15 Steps + 1-Tap Live Test):**
+  - **🧭 Auto-Navigate:** Automatically launch your preferred map app (Google Maps, Waze, VietMap Live, etc.) and start turn-by-turn navigation to a saved Favorite or custom address/coordinates.
+  - **▣ Auto Split-Screen:** Open your favorite 2-app Split Combo (e.g., Maps + YouTube / Spotify) right after boot.
+  - **🎵 Auto Music Playback:** Launch any music app (Spotify, YouTube Music, etc.) with a custom wait delay and auto-press **Play**, or start **Offline Music** (Repeat / Shuffle) from a specific folder on your Box or SD card.
+  - **📱 Launch Any App, ⏳ Custom Boot Delays, 🔊 Startup Volume, ☀️ Screen Brightness / Night Dimmer, 📡 Enable Hotspot, 🧹 Clean RAM & Home, 🏠 Home / ◀ Back.**
+- **✨ 4 One-Tap Quick Templates:** Load a ready-made routine (*Maps & Music*, *Maps & Shuffle*, *Split Screen*, or *Clean Start*) in one tap and customize any step to fit your car.
+
+---
+
+## ✨ All Features (100% Free & 100% Offline)
+
+- **🖱️ Virtual Touchpad & Remote Keyboard:** 60Hz-smooth cursor movement, tap to click, double-tap & drag, floating Home ball, and full phone keyboard typing straight into any car input field.
+- **🧭 1-Tap Navigation & Quick Share:** Send addresses or Google Maps links from your phone straight to your Box, with Favorites, Recents, and iPhone Shortcuts Share Sheet support.
+- **▣ 1-Tap Split Screen:** Pair any two apps side-by-side with customizable ratios (`30/70`, `50/50`, `70/30`), instant Left ↔ Right swap, and saved Combos.
+- **💾 Offline Music Player & Wi-Fi Uploader:** Scan and play MP3/FLAC/M4A files from Box storage or SD card by folder, with drag-and-drop Wi-Fi music upload from your phone or PC.
+
+---
+
+## ⚡ Tự động hóa khi nổ máy (Tab Tự động)
+
+Cài đặt 1 lần duy nhất — từ đó mỗi lần lên xe nổ máy, Android Box tự lo hết mọi thứ mà không cần bấm tay:
+
+- **🚗 Tự khởi động cùng xe & Tự bật Wi-Fi Hotspot:** Tự chạy ngầm CarBox Link khi nổ máy và tùy chọn tự bật phát Wi-Fi Hotspot để điện thoại tự kết nối lại ngay.
+- **⏰ Hỗ trợ tới 10 kịch bản theo khung giờ (+ Tự cảnh báo trùng giờ):** Tạo riêng kịch bản cho **☀️ Mặc định**, **🌅 Đi làm sáng**, **🌙 Chiều tối** hoặc bất kỳ khung giờ nào; hệ thống tự phát hiện nếu 2 khung giờ bị trùng nhau, và tự chạy profile **Mặc định** khi không khớp khung giờ nào.
+- **🧩 Kịch bản nối chuỗi tối đa 15 bước (có nút `▶ Chạy thử` trực tiếp trên Box):**
+  - **🧭 Tự dẫn đường:** Tự mở app bản đồ (Google Maps, VietMap Live, Waze...) và bắt đầu chỉ đường tới Điểm yêu thích hoặc địa chỉ/tọa độ cài sẵn.
+  - **▣ Tự chia đôi màn hình:** Tự mở ngay Combo 2 ứng dụng yêu thích (VD: Bản đồ + YouTube / Spotify).
+  - **🎵 Tự phát nhạc:** Tự mở ứng dụng nhạc → chờ vài giây → tự bấm **Play**, hoặc tự phát **Nhạc Offline** (Lặp / Ngẫu nhiên) theo đúng thư mục trên Box/thẻ nhớ.
+  - **📱 Mở bất kỳ App nào, ⏳ Chờ khởi động, 🔊 Chỉnh mức loa, ☀️ Chỉnh độ sáng / Chế độ Đêm dịu mắt, 📡 Bật Hotspot, 🧹 Dọn RAM & về Home.**
+- **✨ 4 kịch bản mẫu 1 chạm:** Nạp nhanh (*Bản đồ & Nhạc*, *Bản đồ & Ngẫu nhiên*, *Chia đôi màn*, *Gọn nhẹ*) rồi tự do thêm/xóa/sắp xếp lại từng bước theo thói quen của bạn.
+
+---
+
 ## 💡 Why CarBox Link?
 
 - **No Overheating / Battery Drain:** Wireless CarPlay & Android Auto heat up your phone and lock out full Android apps. An Android AI Box solves that — and **CarBox Link** lets you control the Box effortlessly from your phone without a clunky Bluetooth air-mouse.
