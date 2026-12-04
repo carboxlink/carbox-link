@@ -1,119 +1,84 @@
-# 🚗 CarBox Link — iPhone / Phone Web Remote for Android AI Box
+# 🚗 CarBox Link — Phone Remote for Android AI Boxes (Google Play Closed Beta)
 
-**Turn your phone into a zero-install wireless remote, touchpad, navigation sender, split-screen controller, and Wi-Fi music uploader for any Android AI Box (CarlinKit Tbox, Ottocast, Binize, Vietmap BS10, Zestech, etc.).**
+**Turn your iPhone or Android phone into a 100% offline wireless touchpad, remote keyboard, navigation sender, split-screen launcher, and offline music controller for any Android AI Box (CarlinKit Tbox, Ottocast, Binize, Vietmap BS10, Zestech, etc.).**
 
-> Perfect for non-touchscreen cars (Mazda CX-30, Mazda 3, CX-5, BMW, Audi, Lexus...) — no App Store install needed! Just open `http://carbox.local:8080` in Safari or Chrome.
+> Built for non-touchscreen cars (Mazda CX-30, Mazda 3, CX-5, Acura, Lexus, BMW, Audi...) — control your car screen right from Safari or Chrome at `http://carbox.local:8080` over your Box's local Wi-Fi hotspot (no SIM card, no internet, zero GPS/personal tracking).
 >
-> 🚀 **Google Play Closed Beta is LIVE! (Free Pro Unlocker for Beta Testers!)**
-> 1. **Join Tester Group (1 click):** https://groups.google.com/g/carbox-link-testers
-> 2. **Install CarBox Link on Google Play:** https://play.google.com/apps/testing/com.mazda.cx30.remote
-> 3. **Get CarBox Link Pro FREE ( Promo Code):** Join the beta and message [**@CarBoxLinkBot**](https://t.me/CarBoxLinkBot) or [**Messenger**](https://m.me/61596766269149) to claim your free Pro code (https://play.google.com/apps/testing/com.mazda.cx30.remote.pro)!
->
-> 🎬 **Watch Live Demo on Mazda CX-30 (YouTube):** https://youtu.be/xJhycn7NZco
-> 💬 **Need setup help or have feature requests?** Join [**r/CarBoxLink**](https://www.reddit.com/r/CarBoxLink) or [**Telegram Community (@CarBoxLinkGroup)**](https://t.me/CarBoxLinkGroup)!
+> 🎬 **Watch Live Demo on Mazda CX-30 (YouTube):** https://youtu.be/xJhycn7NZco  
+> 💬 **Community & Support:** [**Telegram (@CarBoxLinkGroup)**](https://t.me/CarBoxLinkGroup) • [**Reddit (r/CarBoxLink)**](https://www.reddit.com/r/CarBoxLink) • [**Facebook Fanpage**](https://www.facebook.com/profile.php?id=61596766269149)
 
 ### 📸 Real In-Car Photos (Mazda CX-30 Non-Touchscreen + iPhone)
 
-| Wireless Touchpad in Cockpit | 1-Tap Split Screen | Offline Music (693 Tracks) & SmartTube |
+| Wireless Touchpad in Cockpit | 1-Tap Split Screen | Offline Music & SmartTube |
 | :---: | :---: | :---: |
 | ![Wireless Touchpad on Mazda CX-30](01_cx30_cockpit_touchpad.jpg) | ![1-Tap Split Screen on Mazda CX-30](05_cx30_split_screen.jpg) | ![Offline Music and SmartTube Remote](04_cx30_music_smarttube.jpg) |
 
-### 📱 v1.1.7 Interface Preview (Box Setup • Remote Keyboard • Auto Workflows)
+---
 
-| Android Box Quick Setup (QR + Auto-Start) | Phone Remote (60Hz Touchpad + Keyboard) | Dedicated Auto Tab (Morning / Evening Workflows) |
-| :---: | :---: | :---: |
-| ![CarBox Link Box Setup UI](v117_box_setup_en.png) | ![CarBox Link Phone Remote UI](v117_remote_en.png) | ![CarBox Link Auto Workflows UI](v117_auto_en.png) |
+## 🚀 Join Google Play Closed Beta (Free Pro Unlocker Included!)
+
+Standalone APK downloads are paused while we run our **14-day Google Play Closed Beta**. Every beta tester gets **CarBox Link** (100% Free, all features unlocked) plus a **$0 Google Play Promo Code** for **CarBox Link Pro**!
+
+### Step 1 — Join the Tester Google Group (1 click)
+Open **https://groups.google.com/g/carbox-link-testers** and click **Join group** *(using the same Google account as your Android AI Box / Play Store)*.
+
+### Step 2 — Opt-in & Install CarBox Link (Free) on Google Play
+1. Open **https://play.google.com/apps/testing/com.mazda.cx30.remote** and click **Become a tester**.
+2. Install **CarBox Link** directly from Google Play: **https://play.google.com/store/apps/details?id=com.mazda.cx30.remote**
+
+### Step 3 — Claim CarBox Link Pro FREE (\$0 Promo Code)
+1. Open **https://play.google.com/apps/testing/com.mazda.cx30.remote.pro** and click **Become a tester**.
+2. On Google Play, tap **Redeem** (or open **Play Store → Profile → Payments & subscriptions → Redeem code**) and enter any unused code from the table below to install **CarBox Link Pro** for **\$0**:
+
+| # | GitHub Beta Promo Code | # | GitHub Beta Promo Code | # | GitHub Beta Promo Code |
+| :-: | :--- | :-: | :--- | :-: | :--- |
+| 1 | `2JYXDWAUCFS651DXSL70WFB` | 6 | `2PQPY41MZ7XB3W9TNHQUYGL` | 11 | `RF5D4P049D7EEL4XP7XL6SS` |
+| 2 | `1V5GNLRSKC808JGEHU4B6ZW` | 7 | `FRJ4G8DVRWRYTCVN5JXCX8K` | 12 | `NG6CSGFK67CDE7U8XYXU6WU` |
+| 3 | `5ZZJK6EE230S2WWX0TYSD2K` | 8 | `7SZZQ6JEGQDNEYYQ2B57KVS` | 13 | `9027M9GSEB4X7XXY6C2LRA1` |
+| 4 | `P8KXAUGZ6E0XKGQ9U94LS9J` | 9 | `NLK05MP61H74G47C0C6G6KM` | 14 | `TKFDWLDVJ0SZW9CYR7XV5GL` |
+| 5 | `8S4BYY6YTY3D71ZD86DLH4T` | 10 | `4QFJEYZHPWH7PW13NCZ53FT` | 15 | `8V499XS6UCJYVQHQ95DYB2K` |
+
+> *If all 15 codes above are already redeemed, message [**@CarBoxLinkBot**](https://t.me/CarBoxLinkBot) or [**Messenger**](https://m.me/61596766269149) for a fresh \$0 code!*
+
+### Step 4 — 1-Minute Setup on Your Android AI Box
+1. Open **CarBox Link** once on your Android Box and complete the **Quick Setup**:
+   - **Step 1**: Enable **Accessibility** (required for virtual mouse, keyboard & split-screen).
+   - **Step 2**: Allow Background Run & disable *Pause app activity if unused*.
+   - **Step 3** *(Optional)*: Enable Notification Access to display Spotify/YouTube song titles.
+2. Connect your phone and Box to the same Wi-Fi (Box Hotspot or car Wi-Fi) and open **`http://carbox.local:8080`** in Safari or Chrome.
+3. **Pro Tip — Pin as a Native App:**
+   - **iPhone (Safari)**: Tap **Share (`⬆`)** → **Add to Home Screen**.
+   - **Android (Chrome)**: Tap **`⋮`** → **Add to Home screen**.
+
+---
+
+## 🇻🇳 Hướng dẫn tham gia Google Play Closed Beta & nhập mã Pro 0đ
+
+Link tải file APK rời đang tạm ẩn để mọi người dùng bản chính thức trên **Google Play (CH Play)**:
+
+1. **Bước 1 — Tham gia nhóm Tester (1 chạm):**  
+   Mở **https://groups.google.com/g/carbox-link-testers** và bấm **Tham gia nhóm (Join group)** *(bằng đúng Gmail đăng nhập CH Play trên Android Box / điện thoại)*.
+2. **Bước 2 — Cài CarBox Link (Miễn phí) từ CH Play:**  
+   - Bấm **Become a tester**: **https://play.google.com/apps/testing/com.mazda.cx30.remote**  
+   - Tải trên CH Play: **https://play.google.com/store/apps/details?id=com.mazda.cx30.remote**
+3. **Bước 3 — Nhận miễn phí CarBox Link Pro (0đ) bằng Promo Code:**  
+   - Bấm **Become a tester**: **https://play.google.com/apps/testing/com.mazda.cx30.remote.pro**  
+   - Mở **CH Play → Avatar góc trên phải → Thanh toán & gói thuê bao → Đổi mã (Redeem code)** → nhập 1 trong 15 mã ở bảng trên để tải **CarBox Link Pro với giá 0đ** *(nếu mã đã có người dùng, hãy thử mã kế tiếp hoặc nhắn [**@CarBoxLinkBot**](https://t.me/CarBoxLinkBot) / [**Messenger**](https://m.me/61596766269149))*.
+4. **Bước 4 — Cài đặt nhanh trên Box:**  
+   Mở **CarBox Link** trên Box để bật Trợ năng (Bước 1) & Chạy nền (Bước 2), nối điện thoại cùng Wi-Fi Hotspot của Box rồi mở **`http://carbox.local:8080`** trên Safari/Chrome.
 
 ---
 
 ## 💡 Why CarBox Link?
 
-- **Why an Android AI Box instead of Wireless CarPlay / Android Auto?**
-  Running Wireless CarPlay / Android Auto on long trips makes your phone **run hot and drain battery fast**, and restricts you from full Android apps (YouTube, true split-screen, offline FLAC/MP3 libraries). An Android AI Box handles all the heavy lifting on the car screen while your phone stays cool.
-- **The Problem with AI Boxes in Real Cars:**
-  Even when an AI Box connects to your car screen, **non-touchscreen cars** (Mazda rotary knob, Lexus/Acura trackpad, BMW/Audi dials) can't easily tap, scroll, or type in full Android apps — forcing people to buy clunky Bluetooth air-mice or mini keyboards.
-- **The CarBox Link Solution (100% Free & 100% Offline):**
-  No extra mouse to buy and no phone app to install! Your Box simply creates a **local Wi-Fi hotspot** (zero SIM/mobile data required), and your phone becomes an instant wireless touchpad, 1-tap navigation sender, split-screen controller, and music remote in Safari/Chrome.
+- **No Overheating / Battery Drain:** Wireless CarPlay & Android Auto heat up your phone and lock out full Android apps. An Android AI Box solves that — and **CarBox Link** lets you control the Box effortlessly from your phone without a clunky Bluetooth air-mouse.
+- **100% Free & 100% Offline:** All features are unlocked free and run locally over your Box's Wi-Fi hotspot (zero SIM, zero internet, zero external requests).
+- **Privacy Policy:** https://github.com/carboxlink/carbox-link/blob/main/PRIVACY_POLICY.md
 
 ---
 
-## ✨ Key Features
-
-- **🧭 1-Tap Car Navigation**: Send addresses or Google Maps share links directly to **Google Maps**, **Waze**, **VIETMAP LIVE**, or **Navitel** with hands-free auto-start.
-- **🖱️ Large Virtual Touchpad + Double-Tap Drag**: Smooth wireless mouse cursor + double-tap & hold to pan maps or scroll pages, plus draggable Floating Home Ball.
-- **▣ 1-Tap Split Screen**: Launch any 2 apps side-by-side (`30/70`, `50/50`, `70/30`), swap left/right, and save favorite combos.
-- **⚡ Boot Workflow Builder**: Automate multi-step sequences on car ignition (`Wait` → `Open Maps / Split Combo` → `Play Music` → `Home` / `Hotspot`) with 1-tap **Test Now**.
-- **🎵 Offline Music Player & Wi-Fi Upload**: Built-in MP3/FLAC/M4A player with **steering-wheel media controls**, folder repeat/shuffle, and drag-and-drop Wi-Fi music upload from PC/phone.
-- **🎬 Instant YouTube Playback**: Search and play directly on SmartTube, NewPipe, or YouTube.
-- **🌐 Bilingual (`EN / VI`)**: Automatically matches your phone and Box language.
-- **🔒 100% Offline & Privacy-First**: Zero GPS tracking, zero personal data collected. Works completely offline over your car's local Wi-Fi / Hotspot.
-
----
-
-## 📥 Download & Install (Google Play Closed Beta)
-
-Standalone APK downloads are temporarily paused while we run our **Google Play Closed Beta**!
-
-1. **Join the Google Group (1-click):** Open https://groups.google.com/g/carbox-link-testers and click **Join group**.
-2. **Opt-in & Install CarBox Link (Free) on Google Play:**
-   - Web opt-in: https://play.google.com/apps/testing/com.mazda.cx30.remote
-   - Google Play Store: https://play.google.com/store/apps/details?id=com.mazda.cx30.remote
-3. **Want CarBox Link Pro FREE (\)?** Message [**@CarBoxLinkBot**](https://t.me/CarBoxLinkBot) or [**Messenger**](https://m.me/61596766269149) after joining to receive a **100% free Google Play Promo Code** for [**CarBox Link Pro**](https://play.google.com/apps/testing/com.mazda.cx30.remote.pro)!
-4. Open **CarBox Link** once on your Android AI Box and complete the **3-step Quick Setup** (Accessibility, Background Run, optional Notification Access).
-5. Connect your phone and Box to the same Wi-Fi (Box Hotspot or car Wi-Fi), then open:
-   **http://carbox.local:8080**
-6. **📱 Pro Tip — Pin as a Native App:**
-   - **iPhone (Safari)**: Share (⬆) → **Add to Home Screen** → **Add**.
-   - **Android (Chrome)**: Menu (⋮) → **Add to Home screen** → **Add**.
----
-
-## 🇻🇳 Hướng dẫn tham gia Google Play Closed Beta (Tặng miễn phí bản Pro)
-
-Hiện tại link tải file APK rời đang tạm ẩn để mọi người tập trung trải nghiệm bản chính thức trên **Google Play (CH Play)**:
-
-1. **Tham gia nhóm Tester (1 chạm):** Mở https://groups.google.com/g/carbox-link-testers và bấm **Tham gia nhóm (Join group)**.
-2. **Tải CarBox Link (Miễn phí) trên CH Play:**
-   - Bấm tham gia test: https://play.google.com/apps/testing/com.mazda.cx30.remote
-   - Link CH Play: https://play.google.com/store/apps/details?id=com.mazda.cx30.remote
-3. **Nhận mã tải miễn phí CarBox Link Pro (0đ):** Sau khi vào nhóm, nhắn [**@CarBoxLinkBot**](https://t.me/CarBoxLinkBot) hoặc [**Messenger**](https://m.me/61596766269149) để nhận **Promo Code 0đ** tải [**CarBox Link Pro**](https://play.google.com/apps/testing/com.mazda.cx30.remote.pro)!
-4. Mở **CarBox Link** trên màn hình Android Box và làm theo **3 bước cài đặt nhanh** (Trợ năng, Chạy nền, Đọc tên bài hát).
-5. Nối điện thoại và Box chung Wi-Fi, mở Safari/Chrome truy cập **http://carbox.local:8080** (có thể **Thêm vào màn hình chính** để dùng như app thật).
-<details>
-<summary>🛠️ <b>Troubleshooting / Optional ADB Fixes</b> (Only if your AI Box blocks or revokes Accessibility)</summary>
-
-Most Android AI Boxes work right out of the box with the 3-step setup above. However, some Android 13–15 Box firmwares hide the `⋮` *Allow restricted settings* menu or aggressively revoke Accessibility / kill background services.
-
-If you have a PC/Mac with ADB (or Wireless ADB on the Box), you can run these standard Android commands once:
-
-```bash
-# 1. Unlock "Restricted Settings" (if Android 13-15 grays out Accessibility and hides the ⋮ menu)
-adb shell appops set com.mazda.cx30.remote ACCESS_RESTRICTED_SETTINGS allow
-
-# 2. Prevent Android from auto-revoking permissions or putting the service to sleep
-adb shell appops set com.mazda.cx30.remote AUTO_REVOKE_PERMISSIONS_IF_UNUSED ignore
-adb shell dumpsys deviceidle whitelist +com.mazda.cx30.remote
-
-# 3. Auto-restore Accessibility on every car boot (built-in self-healing watchdog!)
-# Grants WRITE_SECURE_SETTINGS so CarBox Link automatically re-enables Accessibility if your Box ROM clears it on reboot.
-adb shell pm grant com.mazda.cx30.remote android.permission.WRITE_SECURE_SETTINGS
-
-# 4. (Optional) Enable CarBox Link Accessibility Service immediately via ADB
-# Note: Only run this if you cannot toggle it in Settings (overwrites other enabled accessibility services).
-adb shell settings put secure enabled_accessibility_services com.mazda.cx30.remote/com.mazda.cx30.remote.RemoteAccessibilityService
-adb shell settings put secure accessibility_enabled 1
-```
-
-> **🇻🇳 Ghi chú Tiếng Việt:** Chỉ cần dùng các lệnh ADB trên nếu ROM Android Box của bạn bị ẩn dấu `⋮` (*Cho phép cài đặt bị hạn chế*) trên Android 13–15, không bật được nút Trợ năng, hoặc ROM tự tắt Trợ năng mỗi lần khởi động lại xe (lệnh số **3** sẽ kích hoạt cơ chế **tự khôi phục Trợ năng tích hợp sẵn** trong CarBox Link sau mỗi lần nổ máy).
-
-</details>
-
----
-
-## 👑 Free vs. Pro
-
-- **Free**: 100% of all features unlocked forever! Includes a brief optional support reminder when reopening the remote.
-- **Pro (One-time lifetime unlock per Box)**: Permanently removes the reminder. Completely offline (one-way license verification at most once every 7 days — zero personal data sent).
-- **Get a Pro License Key**:
-  - 🌍 **Global ($5 lifetime)**: Support via [**Ko-fi (ko-fi.com/carboxlink)**](https://ko-fi.com/carboxlink) or message [**@CarBoxLinkBot**](https://t.me/CarBoxLinkBot) with your 8-character **Box ID**.
-  - 🇻🇳 **Việt Nam (99.000đ trọn đời)**: Copy **Mã Box** trong mục `👑 Pro` rồi nhắn [**💬 Messenger**](https://m.me/61596766269149) hoặc [**✈️ Telegram Bot (@CarBoxLinkBot)**](https://t.me/CarBoxLinkBot) để kích hoạt!
-- **Support & Community / Hỗ trợ & Cộng đồng**: [**💬 Telegram Group (@CarBoxLinkGroup)**](https://t.me/CarBoxLinkGroup) • [**🟠 Reddit (r/CarBoxLink)**](https://www.reddit.com/r/CarBoxLink) • [**💬 Messenger**](https://m.me/61596766269149) • [**📘 Facebook Fanpage**](https://www.facebook.com/profile.php?id=61596766269149) • [**GitHub Issues**](../../issues)
+## 💬 Feedback & Support
+- **Telegram Community:** https://t.me/CarBoxLinkGroup • **Bot:** https://t.me/CarBoxLinkBot
+- **Reddit:** https://www.reddit.com/r/CarBoxLink
+- **Facebook:** [Fanpage](https://www.facebook.com/profile.php?id=61596766269149) • [Messenger](https://m.me/61596766269149)
+- **GitHub Issues:** https://github.com/carboxlink/carbox-link/issues
